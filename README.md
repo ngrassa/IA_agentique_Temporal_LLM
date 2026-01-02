@@ -1,3 +1,7 @@
+# Lien sur Youtube :
+
+https://youtu.be/wORI-TxXLZ4
+
 # IA_agentique_Temporal
 
 Temporal workflow qui déclenche un autoscaling Kubernetes en combinant une analyse via GPT et une décision déterministe (seuils CPU >70 % ou <30 %).
